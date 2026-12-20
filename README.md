@@ -1,6 +1,6 @@
-# Simulando Malwares de captura de dados simples em Python e aprendendo a se proteger.
+# Simulando Malwares de criptografia e captura de dados em Python e aprendendo a se proteger.
 
-<h2>Repositório contendo anotações e telas de capturas da simulação de Malwares de captura de dados.</h2>
+<h2>Repositório contendo anotações e telas de capturas da simulação de Malwares de criptografia de dados.</h2>
 <br>
 <br>
 Arquivos antes de executar o script de criptografia.
