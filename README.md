@@ -3,7 +3,7 @@
 <h2>Repositório contendo anotações e telas de capturas da simulação de Malwares de captura de dados.</h2>
 <br>
 <br>
-
-<img src="">
+Arquivos antes de executar o script de criptografia.
+<img src="https://github.com/dedaloaraujo/Malwares_-_Ransomwares_e_Keyloggers/blob/main/images/Screenshot_2026-12-20_19-33-05.png">
 <br>
 <br>
