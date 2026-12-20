@@ -15,7 +15,7 @@ Arquivos criptografados depois de rodar o script.
 <img src="https://github.com/dedaloaraujo/Malwares_-_Ransomwares_e_Keyloggers/blob/main/images/Screenshot_2026-12-20_19-46-20.png">
 <br>
 <br>
-Arquivos criptografados depois de rodar o script.
+Rodando o script de descriptografia.
 <img src="https://github.com/dedaloaraujo/Malwares_-_Ransomwares_e_Keyloggers/blob/main/images/Screenshot_2026-12-20_19-58-17.png">
 <br>
 <br>
