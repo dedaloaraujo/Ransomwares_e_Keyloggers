@@ -7,3 +7,7 @@ Arquivos antes de executar o script de criptografia.
 <img src="https://github.com/dedaloaraujo/Malwares_-_Ransomwares_e_Keyloggers/blob/main/images/Screenshot_2026-12-20_19-33-05.png">
 <br>
 <br>
+Executando o script.
+<img src="https://github.com/dedaloaraujo/Malwares_-_Ransomwares_e_Keyloggers/blob/main/images/Screenshot_2026-12-20_19-44-07.png">
+<br>
+<br>
